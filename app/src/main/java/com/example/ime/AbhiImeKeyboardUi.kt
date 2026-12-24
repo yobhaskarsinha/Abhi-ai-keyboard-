@@ -875,7 +875,7 @@ private fun BottomFunctionRow(
     )
 
     SpaceKeyCap(
-      label = "${inputMode.shortTag} · OM SPELLS",
+      label = "${inputMode.shortTag} · ABHI AI KEYBOARD",
       height = keyHeight,
       modifier = Modifier.weight(3.2f),
       onClick = onSpace,

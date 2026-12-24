@@ -1,5 +1,5 @@
 <resources>
-    <string name="app_name">OM SPELLS</string>
+    <string name="app_name">ABHI AI KEYBOARD</string>
     <string name="subtype_en_us">English (QWERTY)</string>
     <string name="subtype_hi_in">Hindi / Hinglish</string>
     <string name="ime_description">AI writing keyboard with user-controlled context, Tone Studio, and BYOK Gemini support.</string>

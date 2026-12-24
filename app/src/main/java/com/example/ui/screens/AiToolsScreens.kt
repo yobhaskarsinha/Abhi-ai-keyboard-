@@ -300,9 +300,9 @@ fun AiToolWorkbenchScreen(
       verticalArrangement = Arrangement.spacedBy(12.dp),
     ) {
       if (toolType == AiToolType.CUSTOM_INSTRUCTION) {
-        // Exact Center Reference Phone Header: circular white left button, centered "OM SPELLS", circular white close button
+        // Exact Center Reference Phone Header: circular white left button, centered "ABHI AI KEYBOARD", circular white close button
         AbhiCenteredTopBar(
-          title = "OM SPELLS",
+          title = "ABHI AI KEYBOARD",
           leftContent = {
             AbhiCircleIconButton(
               icon = Icons.Outlined.Tune,
@@ -365,7 +365,7 @@ fun AiToolWorkbenchScreen(
                 )
                 Spacer(Modifier.height(10.dp))
                 Text(
-                  text = "Share ideas and let OM SPELLS create personalized\nactions for everyday tasks.",
+                  text = "Share ideas and let ABHI AI KEYBOARD create personalized\nactions for everyday tasks.",
                   style = MaterialTheme.typography.bodyMedium,
                   color = colors.textSecondary,
                   textAlign = TextAlign.Center,
@@ -717,7 +717,7 @@ fun AiToolWorkbenchScreen(
                     IconButton(
                       onClick = {
                         val cm = context.getSystemService(Context.CLIPBOARD_SERVICE) as? ClipboardManager
-                        cm?.setPrimaryClip(ClipData.newPlainText("OM SPELLS Result", displaySuggestion.text))
+                        cm?.setPrimaryClip(ClipData.newPlainText("ABHI AI KEYBOARD Result", displaySuggestion.text))
                         copiedNotice = "Copied option ${idx + 1}"
                       }
                     ) {
@@ -786,7 +786,7 @@ fun AiToolWorkbenchScreen(
               value = instructionText,
               onValueChange = { instructionText = it },
               modifier = Modifier.fillMaxWidth().testTag("tool_instruction_field"),
-              placeholder = { Text("Chat with OM SPELLS...", color = colors.textTertiary) },
+              placeholder = { Text("Chat with ABHI AI KEYBOARD...", color = colors.textTertiary) },
               leadingIcon = {
                 Icon(Icons.Outlined.AutoAwesome, contentDescription = null, tint = colors.textTertiary)
               },

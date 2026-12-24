@@ -142,7 +142,7 @@ fun HomeDashboardScreen(
       ) {
         // Exact Left Phone Header: circular avatar/brand mark left, centered title, circular white button right
         AbhiCenteredTopBar(
-          title = "OM SPELLS",
+          title = "ABHI AI KEYBOARD",
           leftContent = {
             Surface(
               shape = CircleShape,
@@ -806,7 +806,7 @@ fun KeyboardSetupGuideScreen(
   ) {
     AbhiScreenHeader(
       title = "Set up your keyboard",
-      subtitle = "Follow these two system steps to type with OM SPELLS.",
+      subtitle = "Follow these two system steps to type with ABHI AI KEYBOARD.",
       onBack = onBack,
     )
 
@@ -842,7 +842,7 @@ fun KeyboardSetupGuideScreen(
         StepNumberBadge("1", done = imeStatus.isEnabledInSystem)
         Spacer(Modifier.width(12.dp))
         Text(
-          text = "Enable OM SPELLS",
+          text = "Enable ABHI AI KEYBOARD",
           style = MaterialTheme.typography.titleMedium,
           color = colors.textPrimary,
         )
@@ -850,7 +850,7 @@ fun KeyboardSetupGuideScreen(
       Spacer(Modifier.height(8.dp))
       Text(
         text =
-          "Android opens your system On-screen Keyboard settings. Toggle on OM SPELLS and return here.",
+          "Android opens your system On-screen Keyboard settings. Toggle on ABHI AI KEYBOARD and return here.",
         style = MaterialTheme.typography.bodySmall,
         color = colors.textSecondary,
       )
@@ -880,7 +880,7 @@ fun KeyboardSetupGuideScreen(
       }
       Spacer(Modifier.height(8.dp))
       Text(
-        text = "Open the Android keyboard switcher and choose OM SPELLS.",
+        text = "Open the Android keyboard switcher and choose ABHI AI KEYBOARD.",
         style = MaterialTheme.typography.bodySmall,
         color = colors.textSecondary,
       )
@@ -1188,7 +1188,7 @@ fun KeyboardPreviewScreen(
 
 /**
  * Three-phone animated presentation composition inspired by the reference image & video final frame,
- * using 100% original OM SPELLS content (no third-party branding or fake metrics).
+ * using 100% original ABHI AI KEYBOARD content (no third-party branding or fake metrics).
  */
 @Composable
 private fun ThreeDevicePresentationShowcase(appState: AppUserState) {
@@ -1202,7 +1202,7 @@ private fun ThreeDevicePresentationShowcase(appState: AppUserState) {
       verticalAlignment = Alignment.CenterVertically,
     ) {
       Text(
-        text = "OM SPELLS · 3-Surface Architecture",
+        text = "ABHI AI KEYBOARD · 3-Surface Architecture",
         style = MaterialTheme.typography.labelMedium,
         color = colors.textSecondary,
       )
@@ -1230,7 +1230,7 @@ private fun ThreeDevicePresentationShowcase(appState: AppUserState) {
     ) {
       // Device 1: Left — Keyboard + Humanize Tools
       StaggeredReveal(delayMillis = 40, key = replayKey) {
-        MockPhoneFrame(title = "OM SPELLS", scaleElevated = false) {
+        MockPhoneFrame(title = "ABHI AI KEYBOARD", scaleElevated = false) {
           Surface(
             shape = RoundedCornerShape(14.dp),
             color = colors.purpleSoft.copy(alpha = 0.7f),
@@ -1342,7 +1342,7 @@ private fun ThreeDevicePresentationShowcase(appState: AppUserState) {
               verticalAlignment = Alignment.CenterVertically,
               horizontalArrangement = Arrangement.SpaceBetween,
             ) {
-              Text("Ask OM SPELLS...", fontSize = 9.sp, color = colors.textTertiary)
+              Text("Ask ABHI AI KEYBOARD...", fontSize = 9.sp, color = colors.textTertiary)
               Icon(
                 Icons.AutoMirrored.Outlined.KeyboardReturn,
                 contentDescription = null,
@@ -1364,7 +1364,7 @@ private fun ThreeDevicePresentationShowcase(appState: AppUserState) {
           ) {
             Column(modifier = Modifier.padding(10.dp)) {
               Text(
-                text = appState.localDisplayName.ifBlank { "OM SPELLS" },
+                text = appState.localDisplayName.ifBlank { "ABHI AI KEYBOARD" },
                 fontSize = 11.sp,
                 fontWeight = FontWeight.SemiBold,
                 color = Color.White,

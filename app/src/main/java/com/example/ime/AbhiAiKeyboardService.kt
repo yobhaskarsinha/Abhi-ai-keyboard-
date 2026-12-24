@@ -533,7 +533,7 @@ class AbhiAiKeyboardService :
         ImeAiPanelState.Error(
           title = "Gemini API key required",
           message =
-            "Add your own Gemini API key in the OM SPELLS app to use AI tools. Normal typing works anytime.",
+            "Add your own Gemini API key in the ABHI AI KEYBOARD app to use AI tools. Normal typing works anytime.",
           canRetry = false,
           showOpenSettings = true,
         )
@@ -740,7 +740,7 @@ class AbhiAiKeyboardService :
 
   private fun copySuggestionToClipboard(suggestion: AiSuggestion) {
     val clipboard = getSystemService(Context.CLIPBOARD_SERVICE) as? ClipboardManager
-    clipboard?.setPrimaryClip(ClipData.newPlainText("OM SPELLS Suggestion", suggestion.text))
+    clipboard?.setPrimaryClip(ClipData.newPlainText("ABHI AI KEYBOARD Suggestion", suggestion.text))
     val current = aiPanelState
     if (current is ImeAiPanelState.Results) {
       aiPanelState = current.copy(statusNotice = "Copied to clipboard")

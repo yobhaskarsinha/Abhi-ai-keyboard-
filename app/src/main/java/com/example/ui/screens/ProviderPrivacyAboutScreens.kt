@@ -677,7 +677,7 @@ fun UsageAndAiSettingsScreen(
         Spacer(Modifier.height(10.dp))
         AbhiSwitchRow(
           title = "AI tools enabled",
-          subtitle = "Disable to use OM SPELLS purely as an offline keyboard.",
+          subtitle = "Disable to use ABHI AI KEYBOARD purely as an offline keyboard.",
           checked = appState.privacySettings.aiFeaturesEnabled,
           onCheckedChange = { v -> onUpdatePrivacy { it.copy(aiFeaturesEnabled = v) } },
         )
@@ -773,7 +773,7 @@ fun AboutAppScreen(onBack: () -> Unit) {
           AbhiBrandMark(size = 54.dp)
           Spacer(Modifier.width(14.dp))
           Column {
-            Text("OM SPELLS", style = MaterialTheme.typography.titleLarge, color = colors.textPrimary)
+            Text("ABHI AI KEYBOARD", style = MaterialTheme.typography.titleLarge, color = colors.textPrimary)
             Text(
               text = "Version ${BuildConfig.VERSION_NAME} (${BuildConfig.VERSION_CODE})",
               style = MaterialTheme.typography.bodySmall,

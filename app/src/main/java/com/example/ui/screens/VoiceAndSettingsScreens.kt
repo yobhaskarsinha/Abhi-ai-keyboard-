@@ -358,7 +358,7 @@ fun SettingsScreen(
               Spacer(Modifier.width(12.dp))
               Column {
                 Text(
-                  text = appState.localDisplayName.ifBlank { "OM SPELLS" },
+                  text = appState.localDisplayName.ifBlank { "ABHI AI KEYBOARD" },
                   style = MaterialTheme.typography.titleMedium,
                   fontWeight = FontWeight.SemiBold,
                   color = Color.White,

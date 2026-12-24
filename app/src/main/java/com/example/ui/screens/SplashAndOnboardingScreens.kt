@@ -105,7 +105,7 @@ fun SplashScreen(
       Spacer(Modifier.height(16.dp))
       StaggeredReveal(delayMillis = 90) {
         Text(
-          text = "OM SPELLS",
+          text = "ABHI AI KEYBOARD",
           style = MaterialTheme.typography.headlineMedium,
           color = colors.textPrimary,
           textAlign = TextAlign.Center,
@@ -287,7 +287,7 @@ fun OnboardingScreen(
               StaggeredReveal(delayMillis = 220, key = activePage) {
                 Text(
                   text =
-                    "Enable OM SPELLS in Android settings, then select it as your active keyboard.",
+                    "Enable ABHI AI KEYBOARD in Android settings, then select it as your active keyboard.",
                   style = MaterialTheme.typography.bodyLarge,
                   color = colors.textSecondary,
                   textAlign = TextAlign.Center,
@@ -514,7 +514,7 @@ private fun AnimatedTiltedKeyboardHero() {
               color = colors.surface.copy(alpha = 0.95f),
             ) {
               Box(contentAlignment = Alignment.Center) {
-                Text("OM SPELLS", fontSize = 9.sp, color = colors.textTertiary)
+                Text("ABHI AI KEYBOARD", fontSize = 9.sp, color = colors.textTertiary)
               }
             }
             Surface(
@@ -662,7 +662,7 @@ private fun OnboardingStepBanner(
       Spacer(Modifier.width(12.dp))
       Column {
         Text(badge, style = MaterialTheme.typography.titleSmall, color = colors.textPrimary)
-        Text("OM SPELLS", style = MaterialTheme.typography.labelSmall, color = colors.textSecondary)
+        Text("ABHI AI KEYBOARD", style = MaterialTheme.typography.labelSmall, color = colors.textSecondary)
       }
     }
     Spacer(Modifier.height(12.dp))
