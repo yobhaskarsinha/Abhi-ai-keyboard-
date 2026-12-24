@@ -1,5 +1,5 @@
 {
-  "name": "Abhi Thakur AI Keyboard",
+  "name": "OM SPELLS",
   "description": "A native Android AI keyboard with a companion app for BYOK Gemini writing tools, Tone Studio, Writing Style profiles, voice instructions, and strict privacy controls.",
   "requestFramePermissions": [],
   "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]

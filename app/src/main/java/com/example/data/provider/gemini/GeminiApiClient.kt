@@ -449,7 +449,7 @@ class GeminiApiClient {
     val tone = request.tone
     val style = request.writingProfile
     return buildString {
-      appendLine("You are the writing assistant inside Abhi Thakur AI Keyboard.")
+      appendLine("You are the writing assistant inside OM SPELLS.")
       appendLine(
         "Generate $count distinct, natural, ready-to-insert message options. Never include markdown wrappers, commentary, or explanations outside JSON."
       )

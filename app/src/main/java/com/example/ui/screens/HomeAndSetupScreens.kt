@@ -142,7 +142,7 @@ fun HomeDashboardScreen(
       ) {
         // Exact Left Phone Header: circular avatar/brand mark left, centered title, circular white button right
         AbhiCenteredTopBar(
-          title = "Abhi AI",
+          title = "OM SPELLS",
           leftContent = {
             Surface(
               shape = CircleShape,
@@ -806,7 +806,7 @@ fun KeyboardSetupGuideScreen(
   ) {
     AbhiScreenHeader(
       title = "Set up your keyboard",
-      subtitle = "Follow these two system steps to type with Abhi Thakur AI Keyboard.",
+      subtitle = "Follow these two system steps to type with OM SPELLS.",
       onBack = onBack,
     )
 
@@ -842,7 +842,7 @@ fun KeyboardSetupGuideScreen(
         StepNumberBadge("1", done = imeStatus.isEnabledInSystem)
         Spacer(Modifier.width(12.dp))
         Text(
-          text = "Enable Abhi Thakur AI Keyboard",
+          text = "Enable OM SPELLS",
           style = MaterialTheme.typography.titleMedium,
           color = colors.textPrimary,
         )
@@ -850,7 +850,7 @@ fun KeyboardSetupGuideScreen(
       Spacer(Modifier.height(8.dp))
       Text(
         text =
-          "Android opens your system On-screen Keyboard settings. Toggle on Abhi Thakur AI Keyboard and return here.",
+          "Android opens your system On-screen Keyboard settings. Toggle on OM SPELLS and return here.",
         style = MaterialTheme.typography.bodySmall,
         color = colors.textSecondary,
       )
@@ -880,7 +880,7 @@ fun KeyboardSetupGuideScreen(
       }
       Spacer(Modifier.height(8.dp))
       Text(
-        text = "Open the Android keyboard switcher and choose Abhi Thakur AI Keyboard.",
+        text = "Open the Android keyboard switcher and choose OM SPELLS.",
         style = MaterialTheme.typography.bodySmall,
         color = colors.textSecondary,
       )
@@ -1188,7 +1188,7 @@ fun KeyboardPreviewScreen(
 
 /**
  * Three-phone animated presentation composition inspired by the reference image & video final frame,
- * using 100% original Abhi Thakur AI Keyboard content (no Keunix branding or fake metrics).
+ * using 100% original OM SPELLS content (no third-party branding or fake metrics).
  */
 @Composable
 private fun ThreeDevicePresentationShowcase(appState: AppUserState) {
@@ -1202,7 +1202,7 @@ private fun ThreeDevicePresentationShowcase(appState: AppUserState) {
       verticalAlignment = Alignment.CenterVertically,
     ) {
       Text(
-        text = "Abhi Thakur AI Keyboard · 3-Surface Architecture",
+        text = "OM SPELLS · 3-Surface Architecture",
         style = MaterialTheme.typography.labelMedium,
         color = colors.textSecondary,
       )
@@ -1230,7 +1230,7 @@ private fun ThreeDevicePresentationShowcase(appState: AppUserState) {
     ) {
       // Device 1: Left — Keyboard + Humanize Tools
       StaggeredReveal(delayMillis = 40, key = replayKey) {
-        MockPhoneFrame(title = "Abhi AI", scaleElevated = false) {
+        MockPhoneFrame(title = "OM SPELLS", scaleElevated = false) {
           Surface(
             shape = RoundedCornerShape(14.dp),
             color = colors.purpleSoft.copy(alpha = 0.7f),
@@ -1342,7 +1342,7 @@ private fun ThreeDevicePresentationShowcase(appState: AppUserState) {
               verticalAlignment = Alignment.CenterVertically,
               horizontalArrangement = Arrangement.SpaceBetween,
             ) {
-              Text("Ask Abhi AI...", fontSize = 9.sp, color = colors.textTertiary)
+              Text("Ask OM SPELLS...", fontSize = 9.sp, color = colors.textTertiary)
               Icon(
                 Icons.AutoMirrored.Outlined.KeyboardReturn,
                 contentDescription = null,
@@ -1364,7 +1364,7 @@ private fun ThreeDevicePresentationShowcase(appState: AppUserState) {
           ) {
             Column(modifier = Modifier.padding(10.dp)) {
               Text(
-                text = appState.localDisplayName.ifBlank { "Abhi Thakur AI" },
+                text = appState.localDisplayName.ifBlank { "OM SPELLS" },
                 fontSize = 11.sp,
                 fontWeight = FontWeight.SemiBold,
                 color = Color.White,

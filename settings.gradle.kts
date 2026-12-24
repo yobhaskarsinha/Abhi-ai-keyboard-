@@ -22,6 +22,6 @@ dependencyResolutionManagement {
   }
 }
 
-rootProject.name = "Abhi Thakur AI Keyboard"
+rootProject.name = "OM SPELLS"
 
 include(":app")
